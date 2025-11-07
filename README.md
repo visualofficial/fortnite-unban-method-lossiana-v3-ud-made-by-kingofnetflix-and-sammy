@@ -1,2 +1,1 @@
-# fortnite-unban-method-lossiana-v3-ud-made-by-kingofnetflix-and-sammy
-unban method fortnite
+first u wanna run FNCLEAN.bat as admin then run lncyclean once thats done run apple cleaner click 1 and do n then restart drive change ask chatgpt to randomize your serial then restart use ripple to spoof perm then it will restart your pc after use lcb use kernel drive MEGA ud click apply then use skibidi driver spoof apply then use network virtualization then use sammys free hardware to spoof then ur UD.
